@@ -1,0 +1,59 @@
+# Core
+playwright
+pydantic
+pydantic-settings
+textual
+watchdog
+
+# Desktop GUI
+PyQt6
+
+# Scraping & Parsing
+beautifulsoup4
+readability-lxml
+html2text
+httpx
+robotexclusionrulesparser
+lxml==5.4.0
+
+# Evasion, AI & ML
+playwright-stealth
+imagehash
+Pillow
+numpy
+instructor
+openai
+stable-baselines3[extra]
+gymnasium
+
+# Database
+dataset
+
+# Voice & AI Assistant
+pyttsx3
+speechrecognition
+pyaudio
+
+# Google Workspace Integration
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+
+# Microsoft Office Integration
+python-docx
+openpyxl
+python-pptx
+
+# Additional document formats
+markdown
+pypdf2
+jinja2
+
+# Intelligent Search & Async Support
+aiohttp
+asyncio
+# Task scheduling
+schedule
+
+# Hot reloading support
+watchdog
