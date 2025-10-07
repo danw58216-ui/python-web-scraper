@@ -1,0 +1,6 @@
+logs/
+artifacts/
+_site/
+_nightly/
+__pycache__/
+*.pyc
